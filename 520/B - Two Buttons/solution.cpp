@@ -7,33 +7,35 @@ using ll = long long;
 void solve() {
     int n,m;
     cin>>n>>m;
-    unordered_map<int,int> d;
+    unordered_map<int,int> dist;
     queue<int> q;
- 
-    d[m]=0;
+    dist[m] = 0;
     q.push(m);
     while (!q.empty()) {
         int v = q.front();
         q.pop();
         if (v==n)
             break;
-        if (!d[v+1]) {
-            d[v+1]=d[v]+1;
+        //Operation 1: x++;
+        if (!dist[v+1]) {
+            dist[v+1] = dist[v] +1;
             q.push(v+1);
         }
-        if (v%2==0&&!d[v/2]) {
-            d[v/2] = d[v]+1;
+        //Operation 2: x /=2;
+        if (v%2==0 && !dist[v/2]) {
+            dist[v/2] = dist[v] +1;
             q.push(v/2);
         }
     }
-    cout<<d[n];
+    cout<<dist[n];
 }
  
-int main(){
+int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
-    solve();
+    // int t;
+    // cin>>t;
+    // while (t--)
+        solve();
     return 0;
 }
- 
- 
