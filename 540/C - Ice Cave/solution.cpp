@@ -18,32 +18,32 @@ void solve() {
         cin>>adj[i];
     int r1,r2,c1,c2;
     cin>>r1>>c1;
-    cin>>r2>>c2;
     r1--;
-    r2--;
     c1--;
+    cin>>r2>>c2;
+    r2--;
     c2--;
-    vector<pair<int,int>> dx = {{0,1},{0,-1},{1,0},{-1,0}};
     queue<pair<int,int>> q;
     q.push({r1,c1});
+    vector<pair<int,int>> dx = {{0,1},{0,-1},{1,0},{-1,0}};
+ 
     adj[r1][c1] = 'X';
     while (!q.empty()) {
-        auto [x,y] = q.front();
+        auto [u,v] = q.front();
         q.pop();
-        for (auto [u,v]:dx) {
-            int a = x + u;
-            int b = y + v;
+        for (auto [x,y]:dx) {
+            int a = u+x;
+            int b = v+y;
             if (check(a,b)) {
-                if (a == r2 && b == c2 && adj[a][b] == 'X') {
+                if (a == r2 && b==c2 && adj[a][b] == 'X') {
                     cout<<"YES";
                     return;
                 }
-                if (adj[a][b] == '.') {
+                if (adj[a][b]=='.') {
                     adj[a][b] = 'X';
                     q.push({a,b});
                 }
             }
- 
         }
     }
     cout<<"NO";
