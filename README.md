@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 237 | 28 |
+| 238 | 28 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (5)
+- [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (13)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (28)
@@ -58,6 +58,7 @@
 | 357C | [Knight Tournament](https://codeforces.com/contest/357/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/FinalInvictus/Codeforces-Submissions/blob/HEAD/357/C%20-%20Knight%20Tournament/solution.cpp) |
 | 651C | [Watchmen](https://codeforces.com/contest/651/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/FinalInvictus/Codeforces-Submissions/blob/HEAD/651/C%20-%20Watchmen/solution.cpp) |
 | 791B | [Bear and Friendship Condition](https://codeforces.com/contest/791/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/FinalInvictus/Codeforces-Submissions/blob/HEAD/791/B%20-%20Bear%20and%20Friendship%20Condition/solution.cpp) |
+| 2296D | [DevOps Best Practices 2](https://codeforces.com/contest/2296/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/FinalInvictus/Codeforces-Submissions/blob/HEAD/2296/D%20-%20DevOps%20Best%20Practices%202/solution.cpp) |
 
 ### binary search
 
